@@ -1,1 +1,1 @@
-Welcome to the omniminder wiki!
+Welcome to the omniminder wiki! There is nothing here.
